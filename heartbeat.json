@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:24:19Z",
+  "generatedAt": "2026-12-09T17:34:19Z",
   "components": {
     "driver-app": {
-      "lastRobotCheckAt": "2026-12-09T17:15:31.317Z",
+      "lastRobotCheckAt": "2026-12-09T17:30:31.332Z",
       "staleAfterMinutes": 30
     },
     "public-api": {
-      "lastRobotCheckAt": "2026-12-09T17:15:31.317Z",
+      "lastRobotCheckAt": "2026-12-09T17:33:31.332Z",
       "staleAfterMinutes": 60
     },
     "sign-in": {
-      "lastRobotCheckAt": "2026-12-09T17:15:31.317Z",
+      "lastRobotCheckAt": "2026-12-09T17:30:31.332Z",
       "staleAfterMinutes": 120
     },
     "web-app": {
