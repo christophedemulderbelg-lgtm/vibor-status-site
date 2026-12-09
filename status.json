@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T05:22:52.000Z",
+  "banner": {
+    "kind": "operational",
+    "titleEn": "All systems operational"
+  },
+  "components": [
+    {
+      "id": "web-app",
+      "name": "Web app",
+      "basisMode": "incident",
+      "state": "operational",
+      "freshness": "fresh"
+    },
+    {
+      "id": "driver-app",
+      "name": "Driver app (sync)",
+      "basisMode": "incident",
+      "state": "operational",
+      "freshness": "fresh"
+    },
+    {
+      "id": "sign-in",
+      "name": "Sign-in",
+      "basisMode": "incident",
+      "state": "operational",
+      "freshness": "fresh"
+    },
+    {
+      "id": "public-api",
+      "name": "Public API & integrations",
+      "basisMode": "incident",
+      "state": "operational",
+      "freshness": "fresh"
+    }
+  ],
+  "activeIncidentIds": [],
+  "inProgressMaintenanceIds": [],
+  "freshnessSource": "heartbeat.json"
+}
