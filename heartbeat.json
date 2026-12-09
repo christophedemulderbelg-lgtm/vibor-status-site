@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:34:19Z",
+  "generatedAt": "2026-12-09T17:39:50Z",
   "components": {
     "driver-app": {
-      "lastRobotCheckAt": "2026-12-09T17:30:31.332Z",
+      "lastRobotCheckAt": "2026-12-09T17:30:31.338Z",
       "staleAfterMinutes": 30
     },
     "public-api": {
@@ -11,7 +11,7 @@
       "staleAfterMinutes": 60
     },
     "sign-in": {
-      "lastRobotCheckAt": "2026-12-09T17:30:31.332Z",
+      "lastRobotCheckAt": "2026-12-09T17:30:31.338Z",
       "staleAfterMinutes": 120
     },
     "web-app": {
