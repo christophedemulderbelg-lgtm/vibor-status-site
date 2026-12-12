@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T14:22:49.000Z",
+  "generatedAt": "2026-12-12T15:15:25.000Z",
   "banner": {
-    "kind": "partial_outage",
-    "titleEn": "Partial outage"
+    "kind": "operational",
+    "titleEn": "All systems operational"
   },
   "components": [
     {
       "id": "web-app",
       "name": "Web app",
       "basisMode": "incident",
-      "state": "partial_outage",
-      "freshness": "fresh"
+      "state": "operational",
+      "freshness": "manual"
     },
     {
       "id": "driver-app",
